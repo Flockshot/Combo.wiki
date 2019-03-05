@@ -16,7 +16,7 @@ This is supposed to check if the name of the item in hand of the player, matches
 It does not require the CompareWith.
 Example:
 ```Yaml
-Perms:
+Name:
   Type: "ItemNameEquals"
   Value: "God Sword"
   Deny:
@@ -29,7 +29,7 @@ This ignores the case while matching them.
 It does not require the CompareWith.
 Example:
 ```Yaml
-Perms:
+Name:
   Type: "ItemNameEqualsIgnoreCase"
   Value: "gOd SWoRd"
   Deny:
