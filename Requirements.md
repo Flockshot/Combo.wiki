@@ -2,14 +2,12 @@ Requirements are essentially requirements that must be met before an SubAction c
 
 The plugins offer tons of requirements.
 All requirements follow the same pattern but some may not need every value:
-`
 `AnyNameMustBeUnique:
   Type: ">="           //All of the types are mentioned below.
   Value: "41"          //The value that would be compared.
   CompareWith: 42      //The value will be compared with this.  In this case this requirement will return false
   Deny:                //This is the set of executables to be run if requirement does not passes.
   - "[PlayerMessage] The numbers don't match"`
-`
 
 
 # ItemNameEquals
