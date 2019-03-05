@@ -2,7 +2,7 @@ Requirements are essentially requirements that must be met before an SubAction c
 
 The plugins offer tons of requirements.
 All requirements follow the same pattern but some may not need every value:
-```
+```Yaml
 AnyNameMustBeUnique:
   Type: ">="           //All of the types are mentioned below.
   Value: "41"          //The value that would be compared.
@@ -15,23 +15,23 @@ AnyNameMustBeUnique:
 This is supposed to check if the name of the item in hand of the player, matches the one provided by it.
 It does not require the CompareWith.
 Example:
-`
+```Yaml
 Perms:
   Type: "ItemNameEquals"
   Value: "God Sword"
   Deny:
   - "[PlayerMessage] You don't have the god sword"
-`
+```
 
 # ItemNameEqualsIgnoreCase
 This is supposed to check if the name of the item in hand of the player, matches the one provided by it.
 This ignores the case while matching them.
 It does not require the CompareWith.
 Example:
-`
+```Yaml
 Perms:
   Type: "ItemNameEqualsIgnoreCase"
   Value: "gOd SWoRd"
   Deny:
   - "[PlayerMessage] You don't have the god sword"
-`
+```
