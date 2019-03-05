@@ -14,6 +14,7 @@ AnyNameMustBeUnique:
 # ItemNameEquals
 This is supposed to check if the name of the item in hand of the player, matches the one provided by it.
 It does not require the CompareWith.
+
 Example:
 ```Yaml
 ItemName:
@@ -25,8 +26,8 @@ ItemName:
 
 # ItemNameEqualsIgnoreCase
 This is supposed to check if the name of the item in hand of the player, matches the one provided by it.
-This ignores the case while matching them.
-It does not require the CompareWith.
+This ignores the case while matching them. It does not require the CompareWith.
+
 Example:
 ```Yaml
 ItemName:
